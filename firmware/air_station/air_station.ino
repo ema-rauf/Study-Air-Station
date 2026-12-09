@@ -21,37 +21,37 @@
 
 // ---------------------------------------------------------------- settings
 // Fill these in before flashing.
-const char *WIFI_SSID = "your-wifi-name";
-const char *WIFI_PASS = "your-wifi-password";
+const char *WIFI_SSID = "WIFI";
+const char *WIFI_PASS = "1O17half$123";
 const char *DASH_USER = "admin";
-const char *DASH_PASS = "change-me";       // the dashboard stays off until this is changed
-const char *TG_TOKEN  = "";                // Telegram bot token, empty disables alerts
-const char *TG_CHAT   = "";                // Telegram chat id
-const char *TZ_INFO   = "PKT-5";           // POSIX time zone string
+const char *DASH_PASS = "change-me";       
+const char *TG_TOKEN  = "";               
+const char *TG_CHAT   = "";               
+const char *TZ_INFO   = "PKT-5";          
 
-const float SCD_TEMP_OFFSET_C = 4.0;       // SCD40 default; lower it if the case runs hot
-const uint16_t SCD_ALTITUDE_M = 0;         // metres above sea level
+const float SCD_TEMP_OFFSET_C = 4.0;       
+const uint16_t SCD_ALTITUDE_M = 0;        
 
 // Default thresholds, changeable from the dashboard and kept in flash
-const int DEF_CO2_WARN  = 1000;            // ppm
-const int DEF_CO2_ALERT = 1500;            // ppm
-const int DEF_PM_WARN   = 25;              // ug/m3 PM2.5
-const int DEF_PM_ALERT  = 55;              // ug/m3 PM2.5
-const int DEF_FAN_CO2   = 1000;            // fan on at or above this CO2
-const int DEF_FAN_PM    = 25;              // fan on at or above this PM2.5
-const int FAN_CO2_OFF_DELTA = 200;         // fan off when CO2 is this far below the on point
+const int DEF_CO2_WARN  = 1000;            
+const int DEF_CO2_ALERT = 1500;          
+const int DEF_PM_WARN   = 25;              
+const int DEF_PM_ALERT  = 55;            
+const int DEF_FAN_CO2   = 1000;          
+const int DEF_FAN_PM    = 25;             
+const int FAN_CO2_OFF_DELTA = 200;        
 const int FAN_PM_OFF_DELTA  = 10;
 
-const unsigned long SILENCE_MS      = 10UL * 60UL * 1000UL;   // silence ends by itself
-const unsigned long FAN_MIN_DWELL   = 60UL * 1000UL;          // minimum on or off time
+const unsigned long SILENCE_MS      = 10UL * 60UL * 1000UL;  
+const unsigned long FAN_MIN_DWELL   = 60UL * 1000UL;         
 const unsigned long LOG_PERIOD_MS   = 60UL * 1000UL;
-const unsigned long HIST_PERIOD_MS  = 300UL * 1000UL;         // 288 points = 24 h
-const unsigned long TG_REPEAT_MS    = 30UL * 60UL * 1000UL;   // repeat while still in alert
+const unsigned long HIST_PERIOD_MS  = 300UL * 1000UL;        
+const unsigned long TG_REPEAT_MS    = 30UL * 60UL * 1000UL;  
 
 // ---------------------------------------------------------------- pins
 const int PIN_SDA = 21, PIN_SCL = 22;
-const int PIN_PMS_RX = 16;                 // ESP32 RX2, wired to PMS5003 TX
-const int PIN_PMS_TX = 17;                 // ESP32 TX2, wired to PMS5003 RX
+const int PIN_PMS_RX = 16;                
+const int PIN_PMS_TX = 17;
 const int PIN_SCK = 33, PIN_MOSI = 25, PIN_MISO = 34;
 const int PIN_TFT_CS = 14, PIN_TFT_DC = 27, PIN_TFT_RST = 26;
 const int PIN_SD_CS = 32;
@@ -67,7 +67,7 @@ Preferences prefs;
 
 struct Config {
   int co2Warn, co2Alert, pmWarn, pmAlert, fanCo2, fanPm;
-  int fanMode;                             // 0 auto, 1 on, 2 off
+  int fanMode;                            
 } cfg;
 
 struct Reading {
