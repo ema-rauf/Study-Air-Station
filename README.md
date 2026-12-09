@@ -29,7 +29,6 @@ Layout preview of the three alert states, drawn by the firmware's display code w
 
 Two layer board, 100 x 80 mm. The ESP32 DevKit plugs into sockets. The SCD40, display, microSD module and PMS5003 connect with short jumper cables to pin headers, so each can sit where it works best in the case. The fan and the 5 V supply use screw terminals. The board takes 5 V on a screw terminal, through a Schottky diode against reverse polarity. Use the ESP32 USB port for programming with the 5 V terminal unplugged.
 
-![Schematic](images/schematic.png)
 
 ![PCB routing](images/pcb-routing.png)
 
