@@ -48,11 +48,3 @@ Two layer board, 100 x 80 mm. The ESP32 DevKit plugs into sockets. The SCD40, di
 | RGB LED R, G, B | IO19, IO18, IO5 |
 | Silence button, page button | IO36, IO39 (10k pull-ups on the board) |
 
-
-## Files
-
-- `hardware/` KiCad project (schematic, PCB, project libraries)
-- `firmware/air_station/` Arduino sketch
-- `cad/` case, STEP
-- `BOM.csv` parts, prices, links
-- `images/` renders
